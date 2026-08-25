@@ -1,0 +1,9 @@
+# Local credentials / personal files
+user.txt
+
+# Local configuration
+dist/config.php
+
+task_management_db.sql
+
+dist/assets/
