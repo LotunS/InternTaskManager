@@ -7,3 +7,7 @@ dist/config.php
 task_management_db.sql
 
 dist/assets/
+
+.env
+
+/vendor/

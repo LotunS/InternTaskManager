@@ -1,0 +1,17 @@
+{
+    "name": "miloud/task-manager-f",
+    "autoload": {
+        "psr-4": {
+            "Miloud\\TaskManagerF\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "LotunS",
+            "email": "miloudsaadabdali@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.7"
+    }
+}
